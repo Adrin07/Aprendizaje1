@@ -1,0 +1,14 @@
+
+            h1{
+                color:blue;
+                padding:60px;
+                background-color: aquamarine;
+            }
+            p{
+                padding: 100px;
+                background-color: blueviolet;
+                font-size: 25px;
+            }
+            body{
+                background-color: red;
+            }
